@@ -1,0 +1,31 @@
+body{
+    background-color: #4400ff;
+    border: 2px solid #OObfff; /*ligt blue border */
+    padding: 20px;
+    text-align: center;
+}
+p{
+    color: aliceblue;
+    font-size: 24px;
+}
+h1{
+    color: aliceblue;
+    font-size: 50px;
+}
+input{
+    width: 80%;
+    background: none;
+    border: none;
+    border-bottom: 2px solid #0077ff; /*light blue line*/
+    margin-bottom: 20px;
+color: #0077ff;
+padding: 5px;
+}
+button{
+    border: 2px solid white;
+    background: none;
+    color: aliceblue;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
